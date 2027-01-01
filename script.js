@@ -1,7 +1,7 @@
 // ===== PENGATURAN =====
-const NOMOR_WA = "6285188663990";
+const NOMOR_WA = "6285198347791";
 const PESAN = "Halo, saya tertarik menggunakan jasa desain dan editing Anda. Boleh saya mendapatkan informasi lebih lanjut?";
-const EMAIL = "rnadesain@gmail.com";
+const EMAIL = "rnadesain29@gmail.com";
 
 // ===== PORTOFOLIO =====
 // Ganti contoh dengan karya Anda:
