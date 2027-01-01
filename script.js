@@ -7,6 +7,7 @@ const EMAIL = "rnadesain@gmail.com";
 // Ganti contoh dengan karya Anda:
 // gambar: "images/karya1.jpg"  |  video (opsional): "images/video1.mp4"
 const KARYA = [
+  { judul: "Contoh konsep desain studio", kategori: "Branding", teks: "", gambar: "showcase.jpg", lebar: true },
   { judul: "Logo kedai kopi", kategori: "Logo", teks: "KOPI\nSORE", gambar: "" },
   { judul: "Poster festival musik", kategori: "Poster", teks: "NADA\nKOTA", gambar: "" },
   { judul: "Identitas merek skincare", kategori: "Branding", teks: "lumi", gambar: "" },
@@ -61,7 +62,7 @@ function tampil(filter) {
     ...KARYA.map((k, i) => {
       if (filter !== "Semua" && k.kategori !== filter) return "";
       const b = document.createElement("button");
-      b.className = "work";
+      b.className = k.lebar ? "work wide" : "work";
       const p = document.createElement("p");
       p.textContent = k.judul;
       b.append(visual(k, i), p);

@@ -92,6 +92,10 @@ dialog::backdrop{background:#000c}
 dialog h3{margin:14px 0}
 #closeBtn{display:block;margin:0 0 10px auto;border:0;background:none;font-size:1.3rem;cursor:pointer}
 
+.logo img{border-radius:50%}
+.work.wide{grid-column:span 2;grid-row:span 2;background:#0c0816}
+.work.wide img{object-fit:contain}
+
 @media(max-width:900px){
   .hero,.about{grid-template-columns:1fr}
   .services,.grid{grid-template-columns:repeat(2,1fr)}
@@ -103,6 +107,6 @@ dialog h3{margin:14px 0}
 @media(max-width:520px){
   section{padding-top:64px;padding-bottom:64px}
   .services,.grid{grid-template-columns:1fr}
-  .work:nth-child(n){grid-row:auto}
+  .work:nth-child(n){grid-row:auto;grid-column:auto}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
